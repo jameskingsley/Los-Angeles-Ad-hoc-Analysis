@@ -87,5 +87,4 @@ All 45,533 rows were inserted successfully.
 ######  3. Ad-Hoc SQL Analysis
 * Dashboard with looker: https://lookerstudio.google.com/s/rZkOmPurMoo
 
-Using SQL + Pandas to extract insights.
-
+Using SQL + Pandas to extract insights
